@@ -1,8 +1,8 @@
 const captions={
  home:'Trang chủ giới thiệu ba sàn, cách lấy link và các bước ghi nhận đơn.',
- library:'Thư viện nhóm các link theo sàn, thời gian và trạng thái. Tên gợi nhớ giúp tìm lại sản phẩm.',
+ library:'Bản trên máy tìm link giới thiệu theo đúng sản phẩm. Thư viện cho phép tìm lại link gốc đã lưu theo sàn, thời gian và trạng thái.',
  orders:'Mục đơn hàng giải thích khi nào một giao dịch được ghi nhận. Chỉ lưu link chưa tạo ra đơn hàng.',
- wallet:'Mục tiền hoàn phân biệt khoản đang chờ với số tiền có thể rút. Tính năng chi trả thật chưa mở.'
+ wallet:'Mục tiền hoàn hiển thị trạng thái từng sàn. Shopee và TikTok Shop đang thiết lập, Lazada chỉ lưu link. Chi trả thật chưa mở.'
 }
 const phone=matchMedia('(max-width: 720px)')
 const links=Array.from(document.querySelectorAll('nav a'))
